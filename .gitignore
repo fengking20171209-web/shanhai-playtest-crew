@@ -1,0 +1,27 @@
+# Credentials — never commit keys, in any form
+.env
+.env.*
+*.key
+*.pem
+*credentials*
+*secret*
+
+# Run output and private configs (real game numbers stay private)
+results/
+runs/
+configs/private/
+configs/*_private.json
+configs/*_real.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp

@@ -1,0 +1,206 @@
+{
+  "_comment": "Fully synthetic demo data invented for this tool. Generic names, round numbers, not taken from any real game config.",
+  "acts": [
+    {
+      "boss_id": "elder_boar",
+      "id": "meadow",
+      "max_concurrent": 3,
+      "name": "Meadow",
+      "recommended_atk": 20,
+      "spawn_interval_sec": 2.2,
+      "spawn_table": [
+        {
+          "monster_id": "hare",
+          "weight": 5
+        },
+        {
+          "monster_id": "crow",
+          "weight": 3
+        },
+        {
+          "monster_id": "boar",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "boss_id": "forest_warden",
+      "id": "forest",
+      "max_concurrent": 4,
+      "name": "Forest",
+      "recommended_atk": 32,
+      "spawn_interval_sec": 1.8,
+      "spawn_table": [
+        {
+          "monster_id": "wolf",
+          "weight": 4
+        },
+        {
+          "monster_id": "serpent",
+          "weight": 3
+        },
+        {
+          "monster_id": "golem",
+          "weight": 2
+        },
+        {
+          "monster_id": "crow",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "boss_id": "storm_titan",
+      "id": "peak",
+      "max_concurrent": 4,
+      "name": "Peak",
+      "recommended_atk": 48,
+      "spawn_interval_sec": 1.6,
+      "spawn_table": [
+        {
+          "monster_id": "wraith",
+          "weight": 4
+        },
+        {
+          "monster_id": "brute",
+          "weight": 3
+        },
+        {
+          "monster_id": "golem",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "bosses": [
+    {
+      "armor": 6,
+      "body_radius": 48,
+      "hp": 380,
+      "id": "elder_boar",
+      "name": "Elder Boar",
+      "score": 200,
+      "speed": 65,
+      "weakspot_radius": 16
+    },
+    {
+      "armor": 10,
+      "body_radius": 46,
+      "hp": 700,
+      "id": "forest_warden",
+      "name": "Forest Warden",
+      "score": 300,
+      "speed": 78,
+      "weakspot_radius": 15
+    },
+    {
+      "armor": 15,
+      "body_radius": 50,
+      "hp": 1150,
+      "id": "storm_titan",
+      "name": "Storm Titan",
+      "score": 450,
+      "speed": 88,
+      "weakspot_radius": 15
+    }
+  ],
+  "monsters": [
+    {
+      "armor": 0,
+      "body_radius": 24,
+      "hp": 22,
+      "id": "hare",
+      "name": "Hare",
+      "score": 25,
+      "speed": 85,
+      "stay_sec": 8,
+      "weakspot_radius": 10
+    },
+    {
+      "armor": 0,
+      "body_radius": 22,
+      "hp": 18,
+      "id": "crow",
+      "name": "Crow",
+      "score": 30,
+      "speed": 110,
+      "stay_sec": 6,
+      "weakspot_radius": 9
+    },
+    {
+      "armor": 4,
+      "body_radius": 34,
+      "hp": 52,
+      "id": "boar",
+      "name": "Boar",
+      "score": 40,
+      "speed": 60,
+      "stay_sec": 12,
+      "weakspot_radius": 12
+    },
+    {
+      "armor": 3,
+      "body_radius": 28,
+      "hp": 58,
+      "id": "wolf",
+      "name": "Wolf",
+      "score": 35,
+      "speed": 95,
+      "stay_sec": 9,
+      "weakspot_radius": 11
+    },
+    {
+      "armor": 2,
+      "body_radius": 24,
+      "hp": 44,
+      "id": "serpent",
+      "name": "Serpent",
+      "score": 38,
+      "speed": 105,
+      "stay_sec": 8,
+      "weakspot_radius": 10
+    },
+    {
+      "armor": 12,
+      "body_radius": 40,
+      "hp": 120,
+      "id": "golem",
+      "name": "Golem",
+      "score": 55,
+      "speed": 45,
+      "stay_sec": 14,
+      "weakspot_radius": 13
+    },
+    {
+      "armor": 5,
+      "body_radius": 26,
+      "hp": 76,
+      "id": "wraith",
+      "name": "Wraith",
+      "score": 45,
+      "speed": 120,
+      "stay_sec": 7,
+      "weakspot_radius": 11
+    },
+    {
+      "armor": 16,
+      "body_radius": 42,
+      "hp": 180,
+      "id": "brute",
+      "name": "Brute",
+      "score": 60,
+      "speed": 52,
+      "stay_sec": 13,
+      "weakspot_radius": 14
+    }
+  ],
+  "name": "synthetic-example",
+  "rules": {
+    "armor_k": 60,
+    "boss_spawn_score": 210,
+    "crit_multiplier": 2.0,
+    "full_draw_sec": 0.4,
+    "round_duration_sec": 75
+  },
+  "schema_version": 1
+}

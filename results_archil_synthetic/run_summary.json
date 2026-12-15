@@ -1,0 +1,435 @@
+{
+  "run_id": "20261213T074358Z-108424",
+  "disk_created": false,
+  "disk_path": "runs/20261213T074358Z-108424/",
+  "shards": 16,
+  "runs_per_combo": 200,
+  "seed_base": 20261213,
+  "max_parallel": 8,
+  "cost_plan": {
+    "shards": 16,
+    "planned_exec_calls": 17,
+    "exec_call_fee_usd": 5e-05,
+    "estimated_exec_cost_usd": 0.00085,
+    "budget_usd": 30.0,
+    "note": "Estimate covers serverless exec call fees at the published rate; JSON results on the disk are small, so storage is negligible. Plans over the cap are refused before any API call."
+  },
+  "exec_calls_made": 17,
+  "estimated_exec_cost_usd": 0.00085,
+  "shards_wall_seconds": 19.403,
+  "aggregate_wall_seconds": 5.057,
+  "total_wall_seconds": 24.46,
+  "shard_receipts": [
+    {
+      "shard_id": 0,
+      "file": "shard_00.json",
+      "bytes": 598684,
+      "sha256": "a556790f6b2ac5d0db54f3246c2249994988f6e5773ba4aaa4d476e28907ec07",
+      "sandbox_seconds": 0.181,
+      "wall_seconds": 9.987,
+      "timing": {
+        "executeMs": 1086,
+        "queueMs": 3485,
+        "totalMs": 4571
+      }
+    },
+    {
+      "shard_id": 1,
+      "file": "shard_01.json",
+      "bytes": 598651,
+      "sha256": "b8633b4fc7989e6b9fadbcea7244c9be591e8d34e71c28c60f34fffae95ff6e5",
+      "sandbox_seconds": 0.2,
+      "wall_seconds": 9.528,
+      "timing": {
+        "executeMs": 1169,
+        "queueMs": 3072,
+        "totalMs": 4241
+      }
+    },
+    {
+      "shard_id": 2,
+      "file": "shard_02.json",
+      "bytes": 598651,
+      "sha256": "e490142fed3ff09a669e3865dcdb105e8718c99138b444b3025b072f41d12558",
+      "sandbox_seconds": 0.234,
+      "wall_seconds": 9.904,
+      "timing": {
+        "executeMs": 1107,
+        "queueMs": 3162,
+        "totalMs": 4269
+      }
+    },
+    {
+      "shard_id": 3,
+      "file": "shard_03.json",
+      "bytes": 598714,
+      "sha256": "8ddab27e5d7a79fe57a38d9d0fe5eae2d8f1142908b13656e60d625f0de76925",
+      "sandbox_seconds": 0.226,
+      "wall_seconds": 9.609,
+      "timing": {
+        "executeMs": 1180,
+        "queueMs": 2968,
+        "totalMs": 4148
+      }
+    },
+    {
+      "shard_id": 4,
+      "file": "shard_04.json",
+      "bytes": 598651,
+      "sha256": "310fbae98d5599169650beb75e77651a59da03c4678ddee464014cb6f03bf825",
+      "sandbox_seconds": 0.248,
+      "wall_seconds": 6.988,
+      "timing": {
+        "executeMs": 818,
+        "queueMs": 795,
+        "totalMs": 1613
+      }
+    },
+    {
+      "shard_id": 5,
+      "file": "shard_05.json",
+      "bytes": 598716,
+      "sha256": "822f4d804df281032b86ccb8e144b6473cd2dacd33deaa30b38b2c5bcb721f19",
+      "sandbox_seconds": 0.184,
+      "wall_seconds": 6.662,
+      "timing": {
+        "executeMs": 302,
+        "queueMs": 859,
+        "totalMs": 1161
+      }
+    },
+    {
+      "shard_id": 6,
+      "file": "shard_06.json",
+      "bytes": 598710,
+      "sha256": "715c0100ad3a983efe0336f1e4497fe60678e766c5cc3951e485f2d816b16da3",
+      "sandbox_seconds": 0.225,
+      "wall_seconds": 9.581,
+      "timing": {
+        "executeMs": 1182,
+        "queueMs": 2979,
+        "totalMs": 4161
+      }
+    },
+    {
+      "shard_id": 7,
+      "file": "shard_07.json",
+      "bytes": 598688,
+      "sha256": "b5dd123948e279b6449b76e23bad8a8b37cae509775d45945383ee6722552a2e",
+      "sandbox_seconds": 0.2,
+      "wall_seconds": 6.935,
+      "timing": {
+        "executeMs": 608,
+        "queueMs": 536,
+        "totalMs": 1144
+      }
+    },
+    {
+      "shard_id": 8,
+      "file": "shard_08.json",
+      "bytes": 598596,
+      "sha256": "48c5fc87e78d712900f8543b211cf0185e0e8a940455b62e5de0e39571912b34",
+      "sandbox_seconds": 0.185,
+      "wall_seconds": 5.453,
+      "timing": {
+        "executeMs": 1279,
+        "queueMs": 2815,
+        "totalMs": 4094
+      }
+    },
+    {
+      "shard_id": 9,
+      "file": "shard_09.json",
+      "bytes": 598624,
+      "sha256": "2092c3df05a7074c3a3a85d90693853782224b558d626ccf750eab33b090ae79",
+      "sandbox_seconds": 0.187,
+      "wall_seconds": 2.957,
+      "timing": {
+        "executeMs": 500,
+        "queueMs": 444,
+        "totalMs": 944
+      }
+    },
+    {
+      "shard_id": 10,
+      "file": "shard_10.json",
+      "bytes": 600415,
+      "sha256": "7fb2d3183abd4214988115bea68a7fbcfff4ca843a445985c4aa2d6df3288675",
+      "sandbox_seconds": 0.185,
+      "wall_seconds": 11.445,
+      "timing": {
+        "executeMs": 2901,
+        "queueMs": 6576,
+        "totalMs": 9477
+      }
+    },
+    {
+      "shard_id": 11,
+      "file": "shard_11.json",
+      "bytes": 600532,
+      "sha256": "10d4c78c56b94dd51294426867a65c06eefb81fc5ef51de4b9202b42312328e2",
+      "sandbox_seconds": 0.18,
+      "wall_seconds": 4.808,
+      "timing": {
+        "executeMs": 407,
+        "queueMs": 1788,
+        "totalMs": 2195
+      }
+    },
+    {
+      "shard_id": 12,
+      "file": "shard_12.json",
+      "bytes": 600541,
+      "sha256": "a589d587018c99040cfc476755226e2737ff9f6f813d9d08aa63497ac596d6a9",
+      "sandbox_seconds": 0.173,
+      "wall_seconds": 3.233,
+      "timing": {
+        "executeMs": 307,
+        "queueMs": 433,
+        "totalMs": 740
+      }
+    },
+    {
+      "shard_id": 13,
+      "file": "shard_13.json",
+      "bytes": 600443,
+      "sha256": "45f982610be83f856e01e29d419b862f0c91ec75eda3d8af51c184f49a4cad71",
+      "sandbox_seconds": 0.185,
+      "wall_seconds": 6.319,
+      "timing": {
+        "executeMs": 868,
+        "queueMs": 2963,
+        "totalMs": 3831
+      }
+    },
+    {
+      "shard_id": 14,
+      "file": "shard_14.json",
+      "bytes": 600454,
+      "sha256": "dcb363f9879e40a952f688d8d93ae19d910cdb6629f65786d8f4a84b35e64bfe",
+      "sandbox_seconds": 0.197,
+      "wall_seconds": 3.371,
+      "timing": {
+        "executeMs": 315,
+        "queueMs": 391,
+        "totalMs": 706
+      }
+    },
+    {
+      "shard_id": 15,
+      "file": "shard_15.json",
+      "bytes": 600472,
+      "sha256": "9253988833346a4f51a403f16fa19d3c86092896d1cde5501bd7b08731cb6db9",
+      "sandbox_seconds": 0.196,
+      "wall_seconds": 3.21,
+      "timing": {
+        "executeMs": 316,
+        "queueMs": 399,
+        "totalMs": 715
+      }
+    }
+  ],
+  "aggregate_timing": {
+    "executeMs": 813,
+    "queueMs": 184,
+    "totalMs": 997
+  },
+  "files": [
+    {
+      "file": "shard_00.json",
+      "bytes": 598684,
+      "sha256": "a556790f6b2ac5d0db54f3246c2249994988f6e5773ba4aaa4d476e28907ec07"
+    },
+    {
+      "file": "shard_01.json",
+      "bytes": 598651,
+      "sha256": "b8633b4fc7989e6b9fadbcea7244c9be591e8d34e71c28c60f34fffae95ff6e5"
+    },
+    {
+      "file": "shard_02.json",
+      "bytes": 598651,
+      "sha256": "e490142fed3ff09a669e3865dcdb105e8718c99138b444b3025b072f41d12558"
+    },
+    {
+      "file": "shard_03.json",
+      "bytes": 598714,
+      "sha256": "8ddab27e5d7a79fe57a38d9d0fe5eae2d8f1142908b13656e60d625f0de76925"
+    },
+    {
+      "file": "shard_04.json",
+      "bytes": 598651,
+      "sha256": "310fbae98d5599169650beb75e77651a59da03c4678ddee464014cb6f03bf825"
+    },
+    {
+      "file": "shard_05.json",
+      "bytes": 598716,
+      "sha256": "822f4d804df281032b86ccb8e144b6473cd2dacd33deaa30b38b2c5bcb721f19"
+    },
+    {
+      "file": "shard_06.json",
+      "bytes": 598710,
+      "sha256": "715c0100ad3a983efe0336f1e4497fe60678e766c5cc3951e485f2d816b16da3"
+    },
+    {
+      "file": "shard_07.json",
+      "bytes": 598688,
+      "sha256": "b5dd123948e279b6449b76e23bad8a8b37cae509775d45945383ee6722552a2e"
+    },
+    {
+      "file": "shard_08.json",
+      "bytes": 598596,
+      "sha256": "48c5fc87e78d712900f8543b211cf0185e0e8a940455b62e5de0e39571912b34"
+    },
+    {
+      "file": "shard_09.json",
+      "bytes": 598624,
+      "sha256": "2092c3df05a7074c3a3a85d90693853782224b558d626ccf750eab33b090ae79"
+    },
+    {
+      "file": "shard_10.json",
+      "bytes": 600415,
+      "sha256": "7fb2d3183abd4214988115bea68a7fbcfff4ca843a445985c4aa2d6df3288675"
+    },
+    {
+      "file": "shard_11.json",
+      "bytes": 600532,
+      "sha256": "10d4c78c56b94dd51294426867a65c06eefb81fc5ef51de4b9202b42312328e2"
+    },
+    {
+      "file": "shard_12.json",
+      "bytes": 600541,
+      "sha256": "a589d587018c99040cfc476755226e2737ff9f6f813d9d08aa63497ac596d6a9"
+    },
+    {
+      "file": "shard_13.json",
+      "bytes": 600443,
+      "sha256": "45f982610be83f856e01e29d419b862f0c91ec75eda3d8af51c184f49a4cad71"
+    },
+    {
+      "file": "shard_14.json",
+      "bytes": 600454,
+      "sha256": "dcb363f9879e40a952f688d8d93ae19d910cdb6629f65786d8f4a84b35e64bfe"
+    },
+    {
+      "file": "shard_15.json",
+      "bytes": 600472,
+      "sha256": "9253988833346a4f51a403f16fa19d3c86092896d1cde5501bd7b08731cb6db9"
+    },
+    {
+      "file": "aggregate.json",
+      "bytes": 9591491,
+      "sha256": "c2cfa4a57f657d6db5e13b5ce89aea84b7eeba3f1063990e40b4524782e152b1"
+    }
+  ],
+  "api_calls": [
+    {
+      "method": "GET",
+      "path": "/api/disks",
+      "status": 200,
+      "seconds": 0.954
+    },
+    {
+      "method": "POST",
+      "path": "/api/exec",
+      "status": 200,
+      "seconds": 6.659
+    },
+    {
+      "method": "POST",
+      "path": "/api/exec",
+      "status": 200,
+      "seconds": 6.931
+    },
+    {
+      "method": "POST",
+      "path": "/api/exec",
+      "status": 200,
+      "seconds": 6.978
+    },
+    {
+      "method": "POST",
+      "path": "/api/exec",
+      "status": 200,
+      "seconds": 9.524
+    },
+    {
+      "method": "POST",
+      "path": "/api/exec",
+      "status": 200,
+      "seconds": 9.57
+    },
+    {
+      "method": "POST",
+      "path": "/api/exec",
+      "status": 200,
+      "seconds": 9.597
+    },
+    {
+      "method": "POST",
+      "path": "/api/exec",
+      "status": 200,
+      "seconds": 2.954
+    },
+    {
+      "method": "POST",
+      "path": "/api/exec",
+      "status": 200,
+      "seconds": 9.898
+    },
+    {
+      "method": "POST",
+      "path": "/api/exec",
+      "status": 200,
+      "seconds": 9.985
+    },
+    {
+      "method": "POST",
+      "path": "/api/exec",
+      "status": 200,
+      "seconds": 5.451
+    },
+    {
+      "method": "POST",
+      "path": "/api/exec",
+      "status": 200,
+      "seconds": 3.226
+    },
+    {
+      "method": "POST",
+      "path": "/api/exec",
+      "status": 200,
+      "seconds": 3.205
+    },
+    {
+      "method": "POST",
+      "path": "/api/exec",
+      "status": 200,
+      "seconds": 3.368
+    },
+    {
+      "method": "POST",
+      "path": "/api/exec",
+      "status": 200,
+      "seconds": 4.804
+    },
+    {
+      "method": "POST",
+      "path": "/api/exec",
+      "status": 200,
+      "seconds": 6.301
+    },
+    {
+      "method": "POST",
+      "path": "/api/exec",
+      "status": 200,
+      "seconds": 11.443
+    },
+    {
+      "method": "POST",
+      "path": "/api/exec",
+      "status": 200,
+      "seconds": 4.892
+    }
+  ],
+  "_sanitization": "Local output path and disk name removed for publication; all run numbers, timings, hashes and API statuses unchanged."
+}

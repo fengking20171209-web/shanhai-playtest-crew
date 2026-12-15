@@ -1,0 +1,320 @@
+{
+  "total_runs": 28800,
+  "duplicate_seeds": 0,
+  "shards": [
+    {
+      "shard_id": 0,
+      "seed_base": 20261213,
+      "runs_per_combo": 200,
+      "config_name": "synthetic-example",
+      "elapsed_sec": 0.094
+    },
+    {
+      "shard_id": 1,
+      "seed_base": 20261213,
+      "runs_per_combo": 200,
+      "config_name": "synthetic-example",
+      "elapsed_sec": 0.112
+    },
+    {
+      "shard_id": 2,
+      "seed_base": 20261213,
+      "runs_per_combo": 200,
+      "config_name": "synthetic-example",
+      "elapsed_sec": 0.1
+    },
+    {
+      "shard_id": 3,
+      "seed_base": 20261213,
+      "runs_per_combo": 200,
+      "config_name": "synthetic-example",
+      "elapsed_sec": 0.098
+    },
+    {
+      "shard_id": 4,
+      "seed_base": 20261213,
+      "runs_per_combo": 200,
+      "config_name": "synthetic-example",
+      "elapsed_sec": 0.094
+    },
+    {
+      "shard_id": 5,
+      "seed_base": 20261213,
+      "runs_per_combo": 200,
+      "config_name": "synthetic-example",
+      "elapsed_sec": 0.096
+    },
+    {
+      "shard_id": 6,
+      "seed_base": 20261213,
+      "runs_per_combo": 200,
+      "config_name": "synthetic-example",
+      "elapsed_sec": 0.101
+    },
+    {
+      "shard_id": 7,
+      "seed_base": 20261213,
+      "runs_per_combo": 200,
+      "config_name": "synthetic-example",
+      "elapsed_sec": 0.094
+    },
+    {
+      "shard_id": 8,
+      "seed_base": 20261213,
+      "runs_per_combo": 200,
+      "config_name": "synthetic-example",
+      "elapsed_sec": 0.097
+    },
+    {
+      "shard_id": 9,
+      "seed_base": 20261213,
+      "runs_per_combo": 200,
+      "config_name": "synthetic-example",
+      "elapsed_sec": 0.097
+    },
+    {
+      "shard_id": 10,
+      "seed_base": 20261213,
+      "runs_per_combo": 200,
+      "config_name": "synthetic-example",
+      "elapsed_sec": 0.095
+    },
+    {
+      "shard_id": 11,
+      "seed_base": 20261213,
+      "runs_per_combo": 200,
+      "config_name": "synthetic-example",
+      "elapsed_sec": 0.094
+    },
+    {
+      "shard_id": 12,
+      "seed_base": 20261213,
+      "runs_per_combo": 200,
+      "config_name": "synthetic-example",
+      "elapsed_sec": 0.095
+    },
+    {
+      "shard_id": 13,
+      "seed_base": 20261213,
+      "runs_per_combo": 200,
+      "config_name": "synthetic-example",
+      "elapsed_sec": 0.096
+    },
+    {
+      "shard_id": 14,
+      "seed_base": 20261213,
+      "runs_per_combo": 200,
+      "config_name": "synthetic-example",
+      "elapsed_sec": 0.094
+    },
+    {
+      "shard_id": 15,
+      "seed_base": 20261213,
+      "runs_per_combo": 200,
+      "config_name": "synthetic-example",
+      "elapsed_sec": 0.095
+    }
+  ],
+  "aggregates": [
+    {
+      "act_id": "meadow",
+      "profile": "novice",
+      "runs": 3200,
+      "win_rate": 0.0016,
+      "boss_spawn_rate": 0.7762,
+      "boss_kill_rate": 0.0016,
+      "boss_kill_rate_given_spawn": 0.002,
+      "avg_score": 210.6,
+      "avg_kills": 7.4,
+      "avg_shots": 35.2,
+      "hit_rate": 0.575,
+      "avg_time_to_boss_sec": 55.2
+    },
+    {
+      "act_id": "meadow",
+      "profile": "regular",
+      "runs": 3200,
+      "win_rate": 0.8497,
+      "boss_spawn_rate": 1.0,
+      "boss_kill_rate": 0.8497,
+      "boss_kill_rate_given_spawn": 0.8497,
+      "avg_score": 392.0,
+      "avg_kills": 7.76,
+      "avg_shots": 38.3,
+      "hit_rate": 0.7791,
+      "avg_time_to_boss_sec": 31.8
+    },
+    {
+      "act_id": "meadow",
+      "profile": "expert",
+      "runs": 3200,
+      "win_rate": 1.0,
+      "boss_spawn_rate": 1.0,
+      "boss_kill_rate": 1.0,
+      "boss_kill_rate_given_spawn": 1.0,
+      "avg_score": 422.6,
+      "avg_kills": 7.69,
+      "avg_shots": 29.6,
+      "hit_rate": 0.9,
+      "avg_time_to_boss_sec": 20.2
+    },
+    {
+      "act_id": "forest",
+      "profile": "novice",
+      "runs": 3200,
+      "win_rate": 0.0,
+      "boss_spawn_rate": 0.7091,
+      "boss_kill_rate": 0.0,
+      "boss_kill_rate_given_spawn": 0.0,
+      "avg_score": 208.4,
+      "avg_kills": 5.91,
+      "avg_shots": 35.2,
+      "hit_rate": 0.5511,
+      "avg_time_to_boss_sec": 54.3
+    },
+    {
+      "act_id": "forest",
+      "profile": "regular",
+      "runs": 3200,
+      "win_rate": 0.5572,
+      "boss_spawn_rate": 0.9997,
+      "boss_kill_rate": 0.5572,
+      "boss_kill_rate_given_spawn": 0.5574,
+      "avg_score": 394.0,
+      "avg_kills": 6.25,
+      "avg_shots": 41.5,
+      "hit_rate": 0.7601,
+      "avg_time_to_boss_sec": 31.1
+    },
+    {
+      "act_id": "forest",
+      "profile": "expert",
+      "runs": 3200,
+      "win_rate": 1.0,
+      "boss_spawn_rate": 1.0,
+      "boss_kill_rate": 1.0,
+      "boss_kill_rate_given_spawn": 1.0,
+      "avg_score": 527.3,
+      "avg_kills": 6.14,
+      "avg_shots": 32.7,
+      "hit_rate": 0.891,
+      "avg_time_to_boss_sec": 18.6
+    },
+    {
+      "act_id": "peak",
+      "profile": "novice",
+      "runs": 3200,
+      "win_rate": 0.0,
+      "boss_spawn_rate": 0.6556,
+      "boss_kill_rate": 0.0,
+      "boss_kill_rate_given_spawn": 0.0,
+      "avg_score": 208.7,
+      "avg_kills": 4.33,
+      "avg_shots": 35.2,
+      "hit_rate": 0.5988,
+      "avg_time_to_boss_sec": 53.9
+    },
+    {
+      "act_id": "peak",
+      "profile": "regular",
+      "runs": 3200,
+      "win_rate": 0.2934,
+      "boss_spawn_rate": 1.0,
+      "boss_kill_rate": 0.2934,
+      "boss_kill_rate_given_spawn": 0.2934,
+      "avg_score": 369.0,
+      "avg_kills": 4.87,
+      "avg_shots": 42.8,
+      "hit_rate": 0.7845,
+      "avg_time_to_boss_sec": 30.5
+    },
+    {
+      "act_id": "peak",
+      "profile": "expert",
+      "runs": 3200,
+      "win_rate": 0.9991,
+      "boss_spawn_rate": 1.0,
+      "boss_kill_rate": 0.9991,
+      "boss_kill_rate_given_spawn": 0.9991,
+      "avg_score": 688.0,
+      "avg_kills": 4.84,
+      "avg_shots": 35.6,
+      "hit_rate": 0.9146,
+      "avg_time_to_boss_sec": 17.8
+    }
+  ],
+  "anomalies": [
+    {
+      "act_id": "meadow",
+      "profile": "novice",
+      "kind": "too_hard",
+      "detail": "meadow / novice: win rate 0% (< 10%)"
+    },
+    {
+      "act_id": "meadow",
+      "profile": "novice",
+      "kind": "boss_wall",
+      "detail": "meadow / novice: boss reached but killed only 0% of the time -- boss HP/armour or remaining time is the wall, not the trash mobs"
+    },
+    {
+      "act_id": "meadow",
+      "profile": "expert",
+      "kind": "too_easy",
+      "detail": "meadow / expert: win rate 100% (> 85%)"
+    },
+    {
+      "act_id": "meadow",
+      "profile": "expert",
+      "kind": "boss_trivial",
+      "detail": "meadow / expert: boss killed 100% of the times it appears -- boss adds no tension"
+    },
+    {
+      "act_id": "forest",
+      "profile": "novice",
+      "kind": "too_hard",
+      "detail": "forest / novice: win rate 0% (< 10%)"
+    },
+    {
+      "act_id": "forest",
+      "profile": "novice",
+      "kind": "boss_wall",
+      "detail": "forest / novice: boss reached but killed only 0% of the time -- boss HP/armour or remaining time is the wall, not the trash mobs"
+    },
+    {
+      "act_id": "forest",
+      "profile": "expert",
+      "kind": "too_easy",
+      "detail": "forest / expert: win rate 100% (> 85%)"
+    },
+    {
+      "act_id": "forest",
+      "profile": "expert",
+      "kind": "boss_trivial",
+      "detail": "forest / expert: boss killed 100% of the times it appears -- boss adds no tension"
+    },
+    {
+      "act_id": "peak",
+      "profile": "novice",
+      "kind": "too_hard",
+      "detail": "peak / novice: win rate 0% (< 10%)"
+    },
+    {
+      "act_id": "peak",
+      "profile": "novice",
+      "kind": "boss_wall",
+      "detail": "peak / novice: boss reached but killed only 0% of the time -- boss HP/armour or remaining time is the wall, not the trash mobs"
+    },
+    {
+      "act_id": "peak",
+      "profile": "expert",
+      "kind": "too_easy",
+      "detail": "peak / expert: win rate 100% (> 85%)"
+    },
+    {
+      "act_id": "peak",
+      "profile": "expert",
+      "kind": "boss_trivial",
+      "detail": "peak / expert: boss killed 100% of the times it appears -- boss adds no tension"
+    }
+  ]
+}
